@@ -1,0 +1,22 @@
+# Claude Code
+CLAUDE.md
+plans/
+
+# macOS
+.DS_Store
+
+# Recordings
+*.mov
+*.mp4
+
+# Swift/Xcode
+.build/
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+
+# IDE
+.vscode/
+.idea/
