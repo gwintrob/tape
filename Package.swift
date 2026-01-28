@@ -3,14 +3,14 @@
 import PackageDescription
 
 let package = Package(
-    name: "quick-screen-record",
+    name: "tape",
     platforms: [
         .macOS(.v15)
     ],
     targets: [
         .executableTarget(
-            name: "quick-screen-record",
-            path: "Sources/quick-screen-record"
+            name: "tape",
+            path: "Sources/tape"
         )
     ]
 )

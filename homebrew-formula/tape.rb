@@ -1,0 +1,19 @@
+class Tape < Formula
+  desc "Simple CLI screen recorder for macOS"
+  homepage "https://github.com/gwintrob/tape"
+  url "https://github.com/gwintrob/tape/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "REPLACE_WITH_ACTUAL_SHA256"
+  license "MIT"
+
+  depends_on :macos => :sequoia
+  depends_on xcode: ["15.0", :build]
+
+  def install
+    system "swift", "build", "-c", "release", "--disable-sandbox"
+    bin.install ".build/release/tape"
+  end
+
+  test do
+    assert_match "tape", shell_output("#{bin}/tape 2>&1", 1)
+  end
+end

@@ -1,22 +1,20 @@
-# Claude Code
-CLAUDE.md
-plans/
+# Swift/Xcode
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.playground/
 
 # macOS
 .DS_Store
+.AppleDouble
+.LSOverride
 
 # Recordings
 *.mov
 *.mp4
 
-# Swift/Xcode
-.build/
-.swiftpm/
-*.xcodeproj
-*.xcworkspace
-xcuserdata/
-DerivedData/
-
-# IDE
-.vscode/
-.idea/
+# Plans (optional - remove if you want to track plans)
+plans/
